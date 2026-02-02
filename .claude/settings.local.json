@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx vercel:*)",
+      "Bash(curl:*)",
+      "Bash(npx supabase login)",
+      "Bash(npx supabase link:*)",
+      "Bash(SUPABASE_ACCESS_TOKEN=sbp_54209600132404270c3c5d588df55076c88236c3 npx supabase link:*)",
+      "Bash(SUPABASE_ACCESS_TOKEN=sbp_54209600132404270c3c5d588df55076c88236c3 npx supabase functions deploy:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
